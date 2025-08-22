@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f1f1;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 500px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            color: #555;
+        }
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+        .form-group input[type="radio"] {
+            width: auto;
+        }
+        .form-group textarea {
+            height: 100px;
+        }
+        .form-group button {
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .form-group button:hover {
+            background-color: #45a049;
+        }
+        .form-group input[type="reset"] {
+            background-color: #f44336;
+        }
+        .form-group input[type="reset"]:hover {
+            background-color: #e53935;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Formulário</h2>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Dados pessoais</legend>
+            <div class="form-group">
+                <label for="name">Nome:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="address">Endereço:</label>
+                <input type="text" id="address" name="address" required>
+            </div>
+            <div class="form-group">
+                <label for="city">Cidade:</label>
+                <input type="text" id="city" name="city" required>
+            </div>
+            <div class="form-group">
+                <label for="state">Estado:</label>
+                <select id="state" name="state" required>
+                    <option value="SP">São Paulo</option>
+                    <option value="RJ">Rio de Janeiro</option>
+                    <option value="MG">Minas Gerais</option>
+                    <option value="ES">Espírito Santo</option>
+                </select>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Dados profissionais</legend>
+            <div class="form-group">
+                <label>Natureza do Cargo:</label>
+                <label><input type="radio" name="role" value="gerencia"> Gerência</label>
+                <label><input type="radio" name="role" value="financeiro"> Financeiro</label>
+                <label><input type="radio" name="role" value="recepcao"> Recepção</label>
+                <label><input type="radio" name="role" value="administrativo"> Administrativo</label>
+                <label><input type="radio" name="role" value="juridico"> Jurídico</label>
+            </div>
+            <div class="form-group">
+                <label>Área de interesse:</label>
+                <label><input type="checkbox" name="interest" value="computacao"> Computação</label>
+                <label><input type="checkbox" name="interest" value="biologia"> Biologia</label>
+                <label><input type="checkbox" name="interest" value="meio_ambiente"> Meio Ambiente</label>
+                <label><input type="checkbox" name="interest" value="engenharia"> Engenharia</label>
+                <label><input type="checkbox" name="interest" value="historia"> História</label>
+            </div>
+            <div class="form-group">
+                <label for="comments">Mini-currículo:</label>
+                <textarea id="comments" name="comments"></textarea>
+            </div>
+        </fieldset>
+
+        <div class="form-group">
+            <button type="submit">Enviar</button>
+            <input type="reset" value="Limpar">
+        </div>
+    </form>
+</div>
+
+</body>
+</html>
